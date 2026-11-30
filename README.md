@@ -1,4 +1,4 @@
-# Hello, I'm a Backend Python Developer ^_^
+## Hello, I'm a Backend Python Developer ^_^
 
 **Languages, Backend Frameworks & Validation:**
 
@@ -72,7 +72,7 @@
 
 ---
 
-## My Stats:
+### My Stats:
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=TAKoyamitakoyami&theme=radical&hide_border=true" alt="GitHub Streak" />
